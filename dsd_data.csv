@@ -1,0 +1,18 @@
+Product,Items per case (items),Case order minimum (cases),Price of order minimum (dollars),Average sales per two weeks (items),Maximum sales per week (items),Maximum stoarge capacity (items),Current inventory (items), Maximum Lot purchase (lots)
+Amaretto,1,1,25.99 ,0.28125,1.25,8,5,4
+Bourbon,1,1,36.67 ,0.90625,2,8,4,4
+Giffard Spritz,1,1,20.25 ,0.03125,0.25,3,2,2
+Giffard Violette,1,1,26.96 ,0.03125,0.25,3,1.25,2
+Gin ,1,1,25.00 ,0.6875,2,10,8.75,4
+Gold Tequila,1,1,11.90 ,0.5625,1.75,6,1,2
+Hollow Leg N/A Sparling Wine,1,1,13.49 ,0.03125,0.25,6,4,4
+Malort,1,1,20.23 ,0.0625,0.25,3,1.25,2
+Prosecco,1,24,108.70 ,2.75,10,48,0,1
+Silver Rum,1,1,25.07 ,0.125,0.5,6,3.75,2
+Silver Tequila,1,1,22.00 ,1.15625,3.75,10,4,2
+Spiced Rum,1,1,28.01 ,0.09375,0.5,6,3,2
+Syrup - Grenadine,1,1,16.75 ,0.125,0.5,6,2.25,4
+Vodka,1,1,17.00 ,0.875,1.5,10,7.5,4
+Whiskey,1,1,28.00 ,0.6875,1.5,8,5.5,4
+Wine - Frico Bianco,1,1,9.20 ,0.34375,1,6,3,4
+Wine - Frico Sangiovese,1,1,9.20 ,0.46875,1.25,6,0.5,4
