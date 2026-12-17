@@ -38,7 +38,6 @@ A small bar inside an improv theater restocks beer, mixers and liquor from one d
 Safety stock is the only rule that changes cost. More storage would let the bar order just twice for the same cost.
 
 ## Files
-- `model.ipynb`: Pyomo model
+- `model_Capital_Data_Only.ipynb`: Pyomo model
 - `report.pdf`: final report
 
-> The bar's sales and pricing data are not included to protect the business's information.
